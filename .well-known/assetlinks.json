@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.saedniai.twa",
+      "sha256_cert_fingerprints": [
+        "07:E3:02:AD:A5:BC:01:ED:03:38:F8:C4:78:EA:55:B0:50:C1:AA:FF:E1:DB:E1:89:10:87:D1:47:D9:3F:6E:F5"
+      ]
+    }
+  }
+]
